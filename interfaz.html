@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tres en Raya - Moderno</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-wrapper">
+        <div class="card">
+            <h1 class="title">Tres en Raya</h1>
+
+            <div id="setup-screen" class="screen">
+                <p class="subtitle">Ingresa los nombres para jugar</p>
+                <div class="input-group">
+                    <input type="text" id="playerXName" placeholder="Jugador X" autocomplete="off">
+                    <input type="text" id="playerOName" placeholder="Jugador O" autocomplete="off">
+                </div>
+                <button id="startBtn" class="btn-primary">COMENZAR JUEGO</button>
+            </div>
+
+            <div id="game-screen" class="screen hidden">
+                <div id="status" class="status-bar">Esperando...</div>
+                
+                <div class="game-container">
+                    <div data-cell-index="0" class="cell"></div>
+                    <div data-cell-index="1" class="cell"></div>
+                    <div data-cell-index="2" class="cell"></div>
+                    <div data-cell-index="3" class="cell"></div>
+                    <div data-cell-index="4" class="cell"></div>
+                    <div data-cell-index="5" class="cell"></div>
+                    <div data-cell-index="6" class="cell"></div>
+                    <div data-cell-index="7" class="cell"></div>
+                    <div data-cell-index="8" class="cell"></div>
+                </div>
+
+                <button id="restartBtn" class="btn-secondary">Reiniciar Partida</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
